@@ -1,0 +1,4 @@
+scrapy
+markdownify
+google-cloud-storage
+google-crc32c
